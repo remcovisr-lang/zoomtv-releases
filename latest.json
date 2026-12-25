@@ -1,0 +1,7 @@
+{
+  "version": "7.9.1",
+  "notes": "Blijft een zender hangen op bufferen, dan start ZoomTV hem nu vanzelf opnieuw. Het afsluiten wordt niet meer als vastloper genoteerd.",
+  "url": "https://raw.githubusercontent.com/remcovisr-lang/zoomtv-releases/main/ZoomTV-Setup-7.9.1.exe",
+  "size": 71363313,
+  "sha256": "c7f35db742dd9fe0751922c71960290fbb65fb7c0875d6243402887024d43db4"
+}
