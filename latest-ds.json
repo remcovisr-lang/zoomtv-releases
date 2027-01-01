@@ -1,0 +1,7 @@
+{
+  "version": "1.4.7",
+  "notes": "HDR wordt vaker herkend als een bestand onvolledige gegevens heeft. Zet je HDR zelf in Windows aan, dan laat ZoomTV dat staan.",
+  "url": "https://raw.githubusercontent.com/remcovisr-lang/zoomtv-releases/main/ZoomTV-DS-Setup-1.4.7.exe",
+  "size": 42671026,
+  "sha256": "f349e19a8a2f098f4273028b6717ef605a8f15308e820f3e41d504e07545d5f5"
+}
